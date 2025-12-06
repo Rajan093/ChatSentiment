@@ -7,9 +7,6 @@ An AI-powered chatbot that performs real-time sentiment analysis on conversation
 ### Installation
 
 1. Clone the repository
-```bash
-cd LiaPlus_Assignment
-```
 
 2. Create and activate virtual environment
 ```bash
